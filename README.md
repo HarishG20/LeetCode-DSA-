@@ -391,6 +391,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0226-invert-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0938-range-sum-of-bst) |
 ## Binary Search Tree
@@ -410,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0226-invert-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0938-range-sum-of-bst) |
 ## Depth-First Search
@@ -422,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0226-invert-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0938-range-sum-of-bst](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0938-range-sum-of-bst) |
 | [1971-find-if-path-exists-in-graph](https://github.com/HarishG20/LeetCode-DSA-/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
@@ -432,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0226-invert-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/HarishG20/LeetCode-DSA-/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
