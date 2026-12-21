@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0042-trapping-rain-water) |
 | [0044-wildcard-matching](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0338-counting-bits) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0231-power-of-two) |
@@ -473,4 +475,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0572-subtree-of-another-tree) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
