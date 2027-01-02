@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0746-min-cost-climbing-stairs](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0746-min-cost-climbing-stairs) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0860-lemonade-change](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0860-lemonade-change) |
 | [0918-maximum-sum-circular-subarray](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0918-maximum-sum-circular-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/HarishG20/LeetCode-DSA-/tree/master/1004-max-consecutive-ones-iii) |
 | [1425-constrained-subsequence-sum](https://github.com/HarishG20/LeetCode-DSA-/tree/master/1425-constrained-subsequence-sum) |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0044-wildcard-matching) |
 | [0455-assign-cookies](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/HarishG20/LeetCode-DSA-/tree/master/0860-lemonade-change) |
 ## Geometry
 |  |
 | ------- |
